@@ -46,3 +46,12 @@ from sys import path
 
 
 
+# 9-masala
+# file_path=Path(f"C:/Intel")
+# if not file_path.exists():
+#     print("mavjud emas")
+# elif file_path.is_file():
+#     print("mavjud file")
+# else:
+#     print("mavjud papka")
+
