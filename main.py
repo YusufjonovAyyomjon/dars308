@@ -1,0 +1,25 @@
+# 1-masala
+# with open("fayl.txt","w") as f:
+#     f.write("assalomu aleykum")
+import os
+from os import readlink
+from pathlib import Path
+from sys import path
+
+# 2-masala
+# with open("fayl.txt","w") as f:
+#     f.write(input("matn yozin: "))
+
+# 3-masala
+# name=input("file nomi: ")
+# if not name.endswith(".txt"):
+#     name=f"{name}.txt"
+# valyu=input("file ichiga malumot kiriting: ")
+# with open(name,"w") as file:
+#     file.write(valyu)
+
+
+# 4-masala
+# with open("wfghc.txt","r") as file:
+#     print(file.read())
+
