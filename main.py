@@ -55,3 +55,10 @@ from sys import path
 # else:
 #     print("mavjud papka")
 
+
+# 10-masala
+# file_path=Path(f"C:/users")
+# file = os.listdir(file_path)
+# for element in file:
+#     print(element)
+#
