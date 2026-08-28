@@ -23,3 +23,12 @@ from sys import path
 # with open("wfghc.txt","r") as file:
 #     print(file.read())
 
+# 5-masala
+# with open("wfghc.txt","r") as file:
+#     print(file.readline())
+
+
+# 6-masala
+# with open("wfghc.txt","r") as file:
+#     print(file.read(10))
+
