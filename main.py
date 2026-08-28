@@ -32,3 +32,17 @@ from sys import path
 # with open("wfghc.txt","r") as file:
 #     print(file.read(10))
 
+# 7-masala
+# with open("wfghc.txt","r") as file:
+#     file.seek(15)
+#     print(file.read())
+
+# 8-masala
+# file_path=Path(input("nom kiriting: "))
+# if file_path.exists():
+#     print(file_path)
+# else:
+#     print("bunaqa fayl mavjud emas")
+
+
+
